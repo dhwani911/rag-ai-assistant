@@ -2,13 +2,17 @@
 
 A beginner-friendly Retrieval-Augmented Generation (RAG) AI application built using FastAPI, LangChain, ChromaDB, and Ollama.
 
+This project enables users to upload documents and interact with them using natural language by combining semantic search and LLM-based generation to provide context-aware answers from private data.
+
+Through my work with Archivematica, I gained experience with indexing and searching archival records using Elasticsearch. My RAG project helped me explore the next layer: allowing users to ask natural-language questions and receive context-aware answers rather than just a list of matching documents.
+
 This project demonstrates how to:
 
 * Ingest PDF documents
 * Generate embeddings
 * Store embeddings in a vector database
 * Perform semantic search
-* Query a local Large Language Model (LLM)
+* Query a local Large Language Model (Ollama)
 * Build AI APIs using FastAPI
 * Create a production-ready backend architecture
 * Deploy using Docker
